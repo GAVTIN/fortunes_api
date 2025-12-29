@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "message": "Updated message through PUT",
+    "lucky_number": 4222,
+    "spirit_animal": "Phoenixesssss"
+  },
+  {
+    "id": 2,
+    "message": "Love is around the corner!",
+    "lucky_number": 99999,
+    "spirit_animal": "Donkey"
+  },
+  {
+    "id": 3,
+    "message": "Love is around the corner!",
+    "lucky_number": 9,
+    "spirit_animal": "Cat"
+  },
+  {
+    "id": 4,
+    "message": "Hello Changed",
+    "lucky_number": 11,
+    "spirit_animal": "Lioness"
+  },
+  {
+    "id": 7,
+    "message": "Hello",
+    "lucky_number": 7,
+    "spirit_animal": "Camel"
+  },
+  {
+    "id": 8,
+    "message": "Hello",
+    "lucky_number": 11,
+    "spirit_animal": "Lioness"
+  },
+  {
+    "id": 9,
+    "message": "Fortune favors the bold",
+    "lucky_number": 17,
+    "spirit_animal": "Eagle"
+  },
+  {
+    "id": 10,
+    "message": "Fortune favors the bold",
+    "lucky_number": 754,
+    "spirit_animal": "Eagle"
+  },
+  {
+    "id": 11,
+    "message": "Fortune favors the bold and bows to fearless",
+    "lucky_number": 11754,
+    "spirit_animal": "Eagle"
+  },
+  {
+    "id": 12,
+    "message": "Fortune favors the bold",
+    "lucky_number": 753324,
+    "spirit_animal": "Vultures"
+  }
+]
